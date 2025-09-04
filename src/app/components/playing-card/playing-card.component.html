@@ -1,0 +1,40 @@
+<div class="card">
+    <div class="card-inside" [style.background-color]="backgroundColor()">
+        <div class="card-header">
+            <div class="card-header-left">
+                <div class="card-title">
+                    {{ monster().name }}
+                </div>
+            </div>
+            <div class="card-header-right">
+                <div class="card-hp">
+                    {{ monster().hp }}
+                </div>
+                <img [src]="monsterTypeIcon()" alt="" class="card-icon" />
+            </div>
+        </div>
+
+        <figure class="card-thumbnail">
+            <img [src]="monster().image" alt="" class="card-image">
+            <figcaption>{{ monster().figureCaption }}</figcaption>
+        </figure>
+
+        <div class="card-abilities">
+            <div class="card-abilities-main">
+                <div class="card-abilities-cost">
+                    <img [src]="monsterTypeIcon()" alt="" class="card-icon" />
+                    <img [src]="monsterTypeIcon()" alt="" class="card-icon" />
+                </div>
+                <div class="card-abilities-name">
+                    {{ monster().attackName }}
+                </div>
+                <div class="card-abilities-power">
+                    {{ monster().attackStrength }}
+                </div>
+            </div>
+            <div class="card-abilities-description">
+                {{ monster().attackDescription }}
+            </div>
+        </div>
+    </div>
+</div>
